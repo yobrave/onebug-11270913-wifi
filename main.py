@@ -5,7 +5,7 @@ from pathlib import Path
 
 word = (Path(__file__).resolve().parent / "entry.txt").read_text(
     encoding="utf-8"
-).strip()
+).strip() or ""
 
 assert word and len(word) <= 20, f"not a one-word answer ({len(word)} chars)"  # gate
 
